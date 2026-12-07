@@ -54,7 +54,7 @@
     "date-fns": "^4.4.0",
     "dotenv": "^18.0.7",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.13",
+    "hono": "^4.13.23",
     "lucide-react": "^1.55.0",
     "nitro": "^3.0.260903-beta",
     "pdfjs-dist": "^6.4.299",
